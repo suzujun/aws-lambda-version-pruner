@@ -15,6 +15,6 @@
   "license": "MIT",
   "dependencies": {
     "@actions/core": "1.11.1",
-    "@aws-sdk/client-lambda": "3.938.0"
+    "@aws-sdk/client-lambda": "3.995.0"
   }
 }
